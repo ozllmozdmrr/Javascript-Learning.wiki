@@ -1,0 +1,41 @@
+JavaScript kullanarak verilimizi kullanıcının bilgisayarında tutabiliriz. Bunu birden fazla yöntemi vardır. LOCAL STORAGE ve SESSION STORAGE bu yöntemlerden ikisi.
+
+bq. #  Local storage yapısı çerezlere benzer. Atadığımız bilgi kullanıcının bilgisayarında depolanır. Bu veriler kullanıcı , tarayıcı geçmişini temizleyene veya tarayıcı silene kadar bilgisayarında kalır. 
+
+bq. #  Session storage yapısında ise veriler kullanıcı ilgili sekmeyi kapatana kadar saklanır. Sekme kapatıldığı anda veriler silinir.
+
+Storage yapısı çerezlere çok benzer, ancak bazı farklar vardır. Bunlar:
+ * Storage yapısı için herhangi bir depolama boyutu limiti yoktur.
+ * Storage HTTP request ile iletilemez.
+ * Storage yapısında bir son kullanım tarihi yoktur.
+
+***
+HTTP Request / Response
+İstemcide sunucudan bir takım verileri , listeleri çekip göstermek istediğimizde, veya bir kayıt oluşturma, bir sipariş verme, Tamam düğmesine bastığımızda kullanılan iletişim yöntemidir.
+
+***
+
+
+bq. *setItem()*  : Storage yapısında tarayıcıya bir veri eklemek için "setItem(değişken, değer)" fonksiyonu kullanılır.
+     
+      <pre><code>localStorage.setItem('adSoyad','Ozlem Ozdemir');</code></pre>
+      <pre><code>sessionStorage.setItem('adSoyad','Ozlem Ozdemir');</code></pre>
+
+‼ Eklediğimiz bu storage elemanlarını tarayıcımızın developer tools kısmında *Application* sekmesinde görebiliriz. 
+
+
+bq. *getItem()*  :  Storage yapısında tutulan verileri çekmek için "getItem(değişken)" fonksiyonunu kullanıyoruz. Değişken kısmına çekmek istediğimiz verinin değişkenini yazmamız gerekiyor.
+
+      <pre><code>localStorage.getItem('adSoyad','Ozlem Ozdemir')</code></pre>
+      <pre><code>sessionStorage.getItem('adSoyad','Ozlem Ozdemir');</code></pre>
+
+
+bq. *removeItem()*  : Storage yapısında tutulan veriyi silmek için "removeItem(değişken)" fonksiyonunu kullanıyoruz. Değişken kısmına silmek istediğimiz verinin değişkenini yazmamız gerekiyor.
+
+     <pre><code>localStorage.removeItem('adSoyad');</code></pre>
+     <pre><code>sessionStorage.removeItem('adSoyad');</code></pre>
+
+bq. *clear()*  : Storage yapısındaki tüm verileri silmek için clear() fonksiyonu kullanılır.
+
+      <pre><code>localStorage.clean();</code></pre>
+      <pre><code>sessionStorage.clean()</code></pre>
