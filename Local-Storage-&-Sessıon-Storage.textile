@@ -26,8 +26,8 @@ bq. *setItem()*  : Storage yapısında tarayıcıya bir veri eklemek için "setI
 
 bq. *getItem()*  :  Storage yapısında tutulan verileri çekmek için "getItem(değişken)" fonksiyonunu kullanıyoruz. Değişken kısmına çekmek istediğimiz verinin değişkenini yazmamız gerekiyor.
 
-      <pre><code>localStorage.getItem('adSoyad','Ozlem Ozdemir')</code></pre>
-      <pre><code>sessionStorage.getItem('adSoyad','Ozlem Ozdemir');</code></pre>
+      <pre><code>localStorage.getItem('adSoyad')</code></pre>
+      <pre><code>sessionStorage.getItem('adSoyad');</code></pre>
 
 
 bq. *removeItem()*  : Storage yapısında tutulan veriyi silmek için "removeItem(değişken)" fonksiyonunu kullanıyoruz. Değişken kısmına silmek istediğimiz verinin değişkenini yazmamız gerekiyor.
